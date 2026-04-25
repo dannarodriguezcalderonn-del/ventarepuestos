@@ -1,0 +1,132 @@
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* Menú de Navegación */
+nav {
+    background-color: #d32f2f; /* Rojo Motor */
+    padding: 10px;
+}
+
+.menu-principal {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-principal > li {
+    position: relative;
+    margin: 0 15px;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    display: block;
+}
+
+.menu-principal a:hover {
+    background-color: #b71c1c;
+    border-radius: 5px;
+}
+
+/* Prevista de Submenú */
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: #333;
+    list-style: none;
+    padding: 10px;
+    min-width: 150px;
+    z-index: 100;
+}
+
+.menu-principal li:hover .submenu {
+    display: block;
+}
+
+/* Contenedor y Secciones */
+.contenedor {
+    max-width: 1000px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.seccion {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eee;
+}
+
+.seccion h2 {
+    color: #d32f2f;
+}
+
+.imagen-placeholder img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Estilos del Formulario */
+.formulario-caja {
+    background: #f9f9f9;
+    padding: 20px;
+    border-left: 5px solid #d32f2f;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho */
+}
+
+.btn-enviar {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-enviar:hover {
+    background-color: #d32f2f;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #1a1a1a;
+    color: #999;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
